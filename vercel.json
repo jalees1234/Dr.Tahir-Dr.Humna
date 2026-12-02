@@ -2,5 +2,13 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
   "buildCommand": "npm run build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "rewrites": [
+    {"source":"/mehndi","destination":"/index.html"},
+    {"source":"/barat","destination":"/index.html"},
+    {"source":"/walima","destination":"/index.html"},
+    {"source":"/mehndi-barat","destination":"/index.html"},
+    {"source":"/mehndi-walima","destination":"/index.html"},
+    {"source":"/barat-walima","destination":"/index.html"}
+  ]
 }

@@ -43,6 +43,6 @@ Edit public/wedding-config.json and put replacement media in public/media.
 - events: video, poster, time, venue and description for each event.
 - countdownTo: currently midnight 18 December 2026 in Pakistan (+05:00).
 
-Use H.264 MP4 video and MP3 audio. The supplied videos are animated starter venue photos and the music is a starter instrumental; replace them with your choices. Music begins after tapping to open; some phones may require tapping the music button. Venues and timings currently say To be announced.
+Use H.264 MP4 video and MP3 audio. The supplied videos are animated starter venue photos and the music is a starter instrumental; replace them with your choices. Music begins after tapping to open; some phones may require tapping the music button. Event venues and timings are configured in public/wedding-config.json.
 
-The main invitation is src/App.tsx. Styles are src/styles.css. Push edits to GitHub to trigger a new Vercel deployment. File names and letter casing must match the config exactly. No RSVP is included.
+The main invitation is src/App.tsx. Styles are src/styles.css. Share the main site URL for all three events, or append `/mehndi`, `/barat`, or `/walima` for a single-event invitation. For two events, append `/mehndi-barat`, `/mehndi-walima`, or `/barat-walima`. These links hide other event sections but do not provide security against someone changing the URL. Push edits to GitHub to trigger a new Vercel deployment. File names and letter casing must match the config exactly. No RSVP is included.
