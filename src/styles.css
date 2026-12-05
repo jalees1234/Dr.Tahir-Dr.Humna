@@ -95,3 +95,39 @@ nav{font-size:12px;font-weight:600}
  .guest-list li{font-size:18px}
  .awaiting-list li{font-size:22px}
 }
+
+body{font-size:16px;font-weight:500;line-height:1.6}
+header nav{font-size:13px;font-weight:600}
+.header-date{font-size:11px;font-weight:600;letter-spacing:1.4px;color:#465442}
+.hero .translation{font-size:11px;font-weight:600;letter-spacing:1px;color:#394437}
+.hero .invitation-copy{max-width:650px;margin:20px auto 0;padding:12px 18px;border:1px solid #a98b4d55;border-radius:4px;background:rgba(250,247,238,.78);font-size:17px;line-height:1.75;font-weight:600;letter-spacing:.1px;color:#243d32}
+.hero .countdown span,.hero .tiny{font-size:11px;font-weight:600;letter-spacing:1.2px;color:#394437}
+.hero-bottom{font-size:10px;font-weight:600;color:#465442;letter-spacing:1.2px}
+.celebration-intro p,.farewell p{font-size:16px;font-weight:500;line-height:1.8;color:#344c3e}
+.celebration-intro .eyebrow,.event-heading .eyebrow,.farewell .eyebrow{font-size:12px;font-weight:600;letter-spacing:1.8px}
+.event-description{font-size:16px;font-weight:500;line-height:1.8}
+.detail small{font-size:11px;font-weight:600;letter-spacing:1.2px}
+.event-number,.event-foot{font-size:11px;font-weight:600;letter-spacing:1.2px}
+.guest-list li a{font-size:14px;font-weight:600}
+.event-awaiting{margin-top:14px;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--event-accent) 25%,transparent);color:var(--event-ink)}
+.event-awaiting>span{font-size:12px;font-weight:600;letter-spacing:1.8px}
+.event-awaiting ul{list-style:none;padding:8px 0 0;margin:0}
+.event-awaiting li{padding:3px 0;font:600 17px/1.35 'Cormorant Garamond',serif}
+.music-button small{font-size:10px;font-weight:600;letter-spacing:1.2px}
+.invite-seal .eyebrow{font-size:12px;font-weight:600;letter-spacing:2px}
+.invite-seal small,.sound-hint{font-size:11px;font-weight:500;letter-spacing:1.2px}
+.open-button{font-size:11px;font-weight:600;letter-spacing:2px}
+footer{font-size:10px;font-weight:600;letter-spacing:1.2px;color:#465442}
+
+@media(max-width:700px){
+ header nav{gap:10px;font-size:11px}
+ .hero .translation{max-width:315px;font-size:9px;letter-spacing:.7px}
+ .hero .invitation-copy{max-width:320px;padding:10px 12px;font-size:15px;line-height:1.65}
+ .hero .countdown span,.hero .tiny{font-size:9px;letter-spacing:1px}
+ .hero-bottom{font-size:9px;letter-spacing:1px}
+ .celebration-intro .eyebrow,.event-heading .eyebrow,.farewell .eyebrow{font-size:11px;letter-spacing:1.4px}
+ .event-description{font-size:15px}
+ .event-awaiting li{font-size:16px}
+ .event-number,.event-foot{font-size:10px;letter-spacing:1px}
+ footer{font-size:10px;letter-spacing:1px}
+}
