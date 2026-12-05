@@ -47,6 +47,7 @@
  .hero .translation{font-size:7px;letter-spacing:.7px;max-width:315px;margin:6px auto}
  .hero .invitation-line{font-size:9px;letter-spacing:1px;line-height:1.8}
  .hero .script{font-size:29px}
+
  .hero .wedding-date span{font-size:10px;letter-spacing:1.5px}
  .hero .wedding-date strong{font-size:26px}
  .hero .countdown strong{font-size:37px}
@@ -77,3 +78,20 @@ nav{font-size:12px;font-weight:600}
 
 .hero-photo{background:linear-gradient(rgba(250,247,238,.68),rgba(250,247,238,.68)),var(--couple-photo) center/cover}
 .farewell{background:linear-gradient(rgba(250,247,238,.7),rgba(250,247,238,.7)),var(--couple-photo) center/cover}
+
+.invitation-copy{max-width:560px;margin:20px auto 0;font-size:13px;line-height:1.8;font-weight:500;color:#344c3e}
+.guest-section{padding:90px 24px;text-align:center;background:#f4f0e5}
+.guest-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10vw;max-width:900px;margin:auto}
+.guest-columns h2,.guest-section>.reveal>.eyebrow{font:42px 'Cormorant Garamond',serif;color:var(--ink);margin:0 0 24px}
+.guest-list{list-style:none;padding:0;margin:0 auto;max-width:390px}
+.guest-list li{padding:10px 0;font:19px 'Cormorant Garamond',serif;color:#344c3e}
+.guest-list li a{display:block;color:#79643c;font:13px 'DM Sans',sans-serif;margin-top:4px}
+.awaiting-list li{font-size:24px}
+@media(max-width:700px){
+ .hero .invitation-copy{max-width:320px;font-size:12px;line-height:1.7}
+ .guest-section{padding:70px 24px}
+ .guest-columns{grid-template-columns:1fr;gap:50px}
+ .guest-columns h2,.guest-section>.reveal>.eyebrow{font-size:36px}
+ .guest-list li{font-size:18px}
+ .awaiting-list li{font-size:22px}
+}
