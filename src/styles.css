@@ -113,6 +113,10 @@ header nav{font-size:13px;font-weight:600}
 .event-awaiting>span{font-size:12px;font-weight:600;letter-spacing:1.8px}
 .event-awaiting ul{list-style:none;padding:8px 0 0;margin:0}
 .event-awaiting li{padding:3px 0;font:600 17px/1.35 'Cormorant Garamond',serif}
+.venue-map{display:block;width:100%;height:150px;margin:6px 0 12px;border:0;border-radius:3px}
+.directions-button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:12px 16px;background:var(--event-accent);color:#fff;font-size:11px;font-weight:600;letter-spacing:1.5px;text-align:left;transition:filter .2s}
+.directions-button:hover{filter:brightness(1.12)}
+.directions-button span{font-size:18px}
 .music-button small{font-size:10px;font-weight:600;letter-spacing:1.2px}
 .invite-seal .eyebrow{font-size:12px;font-weight:600;letter-spacing:2px}
 .invite-seal small,.sound-hint{font-size:11px;font-weight:500;letter-spacing:1.2px}
